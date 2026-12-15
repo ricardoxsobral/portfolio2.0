@@ -1,7 +1,6 @@
 import "./Sobre.css";
 import { useEffect, useState } from "react";
 import sobre from "../assets/sobre.png";
-import ricardo from "../assets/EuRicardo.png";
 import ricardo2 from "../assets/EuRicardo2.png";
 import resume from "../assets/ricardo-curriculoPTBR.pdf";
 
@@ -9,7 +8,6 @@ function Sobre() {
   const [isVisible, setIsVisible] = useState(false);
   useEffect(() => {
     const handleScroll = () => {
-      const scrollY = window.scrollY;
       const element = document.getElementById("Sobre-scroll");
       if (element) {
         const elementTop = element.getBoundingClientRect().top;
