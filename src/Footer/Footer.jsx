@@ -1,6 +1,5 @@
 import "./Footer.css";
 import { useState, useEffect } from "react";
-import emailjs from "@emailjs/browser";
 import Swal from "sweetalert2";
 import insta from "../assets/insta.png";
 import linkedin from "../assets/linkedin.png";
@@ -29,7 +28,6 @@ function Footer() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const scrollY = window.scrollY;
       const element = document.getElementById("Footer-scroll");
       if (element) {
         const elementTop = element.getBoundingClientRect().top;
@@ -50,15 +48,8 @@ function Footer() {
   const [tel, setTel] = useState("");
   const [message, setMessage] = useState("");
 
-  function sendEmail(e) {
+  async function sendEmail(e) {
     e.preventDefault();
-
-    const templateParams = {
-      from_name: name,
-      telefone: tel,
-      email: email,
-      message: message,
-    };
 
     if (name === "" || email === "" || tel === "" || message === "") {
       Swal.fire({
@@ -67,35 +58,48 @@ function Footer() {
         text: "Um ou mais campos não foram digitados, digite-os",
       });
     } else {
-      emailjs
-        .send(
-          "service_lh3beyg",
-          "template_hla43yc",
-          templateParams,
-          "_LrIkOhwxMtCgFIuk"
-        )
-        .then((response) => {
-          console.log("Email enviado", response.status, response.text);
-          setName("");
-          setEmail("");
-          setTel("");
-          setMessage("");
-
-          Swal.fire({
-            icon: "success",
-            title: "Email Enviado",
-            text: "Seu email foi enviado com sucesso!",
-          });
-        })
-        .catch((err) => {
-          console.error("Erro ao enviar email", err);
-
-          Swal.fire({
-            icon: "error",
-            title: "Erro ao Enviar",
-            text: "Houve um erro ao enviar o email. Por favor, tente novamente.",
-          });
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            access_key: "45de7b8c-115a-416d-a496-90430255d71b",
+            subject: "Novo contato pelo portfólio",
+            name: name,
+            email: email,
+            telefone: tel,
+            message: message,
+          }),
         });
+
+        const data = await response.json();
+
+        if (!response.ok || !data.success) {
+          throw new Error(data.message);
+        }
+
+        setName("");
+        setEmail("");
+        setTel("");
+        setMessage("");
+
+        Swal.fire({
+          icon: "success",
+          title: "Email Enviado",
+          text: "Seu email foi enviado com sucesso!",
+        });
+      } catch (err) {
+        console.error("Erro ao enviar email", err);
+
+        Swal.fire({
+          icon: "error",
+          title: "Erro ao Enviar",
+          text: "Houve um erro ao enviar o email. Por favor, tente novamente.",
+        });
+      }
     }
   }
 
