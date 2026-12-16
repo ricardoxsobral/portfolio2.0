@@ -39,29 +39,28 @@ function Sobre() {
               </div>
               <div className="subtitle">
                 <h3>
-                  <span className="cor6">Eu desenho e codifico</span>{" "}
-                  experiências de usuário digitais bem pensadas e{" "}
+                  <span className="cor6">Transformo ideias</span>{" "}
+                  em experiências digitais que conectam{" "}
                   <span className="cor7">
-                    adoraria trabalhar com você ou com sua empresa!
+                    negócios e pessoas.
                   </span>
                 </h3>
               </div>
               <div className="text cor8">
                 <p id="Sobre-scroll">
-                  Olá, eu sou Ricardo, um jovem de 19 anos apaixonado por
-                  tecnologia em busca de me tornar um desenvolvedor web
-                  altamente qualificado. Comecei minha jornada adquirindo
-                  conhecimento em desenvolvimento de sistemas por meio de um
-                  curso técnico. Atualmente, estou cursando Análise e
-                  Desenvolvimento de Sistemas, aprofundando meu conhecimento em
-                  programação web, desenvolvimento de aplicativos e
-                  gerenciamento de projetos
+                  Olá! Sou Ricardo, desenvolvedor web apaixonado por tecnologia, design e pela criação de soluções digitais.
                 </p>
                 <p>
-                  Além da minha paixão pela tecnologia, também sou uma pessoa
-                  muito dedicada e comprometida. Acredito que o trabalho em
-                  equipe e a comunicação eficaz são fundamentais para o sucesso
-                  em qualquer projeto.
+                  Trabalho desenvolvendo sites, landing pages e experiências web que unem visual atraente, boa usabilidade e tecnologia. Meu objetivo é ajudar empresas e profissionais a fortalecerem sua presença digital, apresentarem seus serviços e conquistarem novas oportunidades através da internet.
+                </p>
+                <p>
+                  Tenho experiência com desenvolvimento Front-end e tecnologias como React, JavaScript, TypeScript e WordPress, sempre buscando criar projetos responsivos, funcionais e alinhados às necessidades de cada negócio.
+                </p>
+                <p className="cor7">
+                  Mais do que escrever código, quero entender seu projeto e transformar sua ideia em algo que gere resultados.
+                </p>
+                <p>
+                  Vamos tirar sua ideia do papel?
                 </p>
               </div>
               <div className="curriculo">
