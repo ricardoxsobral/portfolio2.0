@@ -7,7 +7,6 @@ import "swiper/css/effect-coverflow";
 import "swiper/css/pagination";
 
 import adv from "../assets/adv.png";
-import doa from "../assets/doa.png";
 import tempo from "../assets/tempo.png";
 import liceu from "../assets/liceu.png";
 import globalads from "../assets/globalads.png";
@@ -22,7 +21,6 @@ function Projects() {
   const [isVisible, setIsVisible] = useState(false);
   useEffect(() => {
     const handleScroll = () => {
-      const scrollY = window.scrollY;
       const element = document.getElementById("Projects-scroll");
       if (element) {
         const elementTop = element.getBoundingClientRect().top;
@@ -52,7 +50,7 @@ function Projects() {
                   <h1>
                     Confira alguns dos meus{" "}
                     <span className="cor6">
-                      projetos pessoais e profissionais
+                      projetos
                     </span>{" "}
                     que eu <span className="cor7">já realizei</span>...
                   </h1>
