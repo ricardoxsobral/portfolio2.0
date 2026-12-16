@@ -66,7 +66,7 @@ function Banner() {
                 </div>
                 <div className="coluna2">
                   <p className="cor3">
-                    Constantemente <span className="cor2">estudando</span>{" "}
+                    Constantemente <span className="cor2">codando</span>{" "}
                     <span className="cor5">(</span>
                     <span className="cor4">!</span>
                     <span className="cor5">);</span>
