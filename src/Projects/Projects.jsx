@@ -6,14 +6,12 @@ import "swiper/css";
 import "swiper/css/effect-coverflow";
 import "swiper/css/pagination";
 
-import adv from "../assets/adv.png";
-import tempo from "../assets/tempo.png";
-import liceu from "../assets/liceu.png";
-import globalads from "../assets/globalads.png";
 import juliana from "../assets/juliana.png";
 import chapet from "../assets/chapet.png";
-import secret from "../assets/secret-word.png";
 import mojh from "../assets/mojh.png";
+import retornocapital from "../assets/retorno-capital.png";
+import nadinefesta from "../assets/nadine-festa.png";
+
 
 import { EffectCoverflow, Pagination } from "swiper/modules";
 
@@ -73,31 +71,45 @@ function Projects() {
             className="mySwiper"
           >
           <SwiperSlide>
-              <a href="https://mojh.com.br/" target="_blank">
+              <a href="https://mojh.com.br/" target="_blank" rel="noreferrer">
                 <img id="Projects-scroll" src={mojh} />
               </a>
               <div className="infos">
                 <h4>Mojh Cosméticos</h4>
                 <div className="btns">
-                  <a href="https://mojh.com.br/" target="_blank">
+                  <a href="https://mojh.com.br/" target="_blank" rel="noreferrer">
                     <h5>Acessar</h5>
                   </a>
                 </div>
               </div>
             </SwiperSlide>
             <SwiperSlide>
-              <a href="https://secret-word-mauve-omega.vercel.app/" target="_blank">
-                <img id="Projects-scroll" src={secret} />
+              <a href="https://retorno-capital.com/" target="_blank" rel="noreferrer">
+                <img id="Projects-scroll" src={retornocapital} />
               </a>
               <div className="infos">
-                <h4>Secret Word</h4>
+                <h4>Retorno Capital</h4>
                 <div className="btns">
-                  <a href="https://secret-word-mauve-omega.vercel.app/" target="_blank">
+                  <a href="https://retorno-capital.com/" target="_blank" rel="noreferrer">
+                    <h5>Acessar</h5>
+                  </a>
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <a href="https://qrcode-album.vercel.app/" target="_blank" rel="noreferrer ">
+                <img id="Projects-scroll" src={nadinefesta} />
+              </a>
+              <div className="infos">
+                <h4>Álbum de Fotos</h4>
+                <div className="btns">
+                  <a href="https://qrcode-album.vercel.app/" target="_blank" rel="noreferrer">
                     <h5>Acessar</h5>
                   </a>
                   <a
-                    href="https://github.com/ricardoxsobral/secret-word"
+                    href="https://github.com/ricardoxsobral/qrcode-album"
                     target="_blank"
+                    rel="noreferrer"      
                   >
                     <h5>GitHub</h5>
                   </a>
@@ -108,6 +120,7 @@ function Projects() {
               <a
                 href="https://taori.com.br/cha-pet/"
                 target="_blank"
+                rel="noreferrer"
               >
                 <img id="Projects-scroll" src={chapet} />
               </a>
@@ -117,25 +130,7 @@ function Projects() {
                   <a
                     href="https://taori.com.br/cha-pet/"
                     target="_blank"
-                  >
-                    <h5>Acessar</h5>
-                  </a>
-                </div>
-              </div>
-            </SwiperSlide>
-            <SwiperSlide>
-              <a
-                href="https://globalads.pro/"
-                target="_blank"
-              >
-                <img id="Projects-scroll" src={globalads} />
-              </a>
-              <div className="infos">
-                <h4>Global ADS</h4>
-                <div className="btns">
-                  <a
-                    href="https://globalads.pro/"
-                    target="_blank"
+                    rel="noreferrer" 
                   >
                     <h5>Acessar</h5>
                   </a>
@@ -146,6 +141,7 @@ function Projects() {
               <a
                 href="https://julianafenix.com/"
                 target="_blank"
+                rel="noreferrer"
               >
                 <img id="Projects-scroll" src={juliana} />
               </a>
@@ -155,40 +151,30 @@ function Projects() {
                   <a
                     href="https://julianafenix.com/"
                     target="_blank"
+                    rel="noreferrer"
                   >
                     <h5>Acessar</h5>
                   </a>
                 </div>
               </div>
             </SwiperSlide>
+            {/*
             <SwiperSlide>
-              <a
-                href="https://liceusaopaulo.com.br/concurso-de-bolsas-2024-cadastro/"
-                target="_blank"
-              >
-                <img id="Projects-scroll" src={liceu} />
+              <a href="https://secret-word-mauve-omega.vercel.app/" target="_blank" rel="noreferrer ">
+                <img id="Projects-scroll" src={secret} />
               </a>
               <div className="infos">
-                <h4>Concurso de Bolsas</h4>
+                <h4>Secret Word</h4>
                 <div className="btns">
+                  <a href="https://secret-word-mauve-omega.vercel.app/" target="_blank" rel="noreferrer">
+                    <h5>Acessar</h5>
+                  </a>
                   <a
-                    href="https://liceusaopaulo.com.br/concurso-de-bolsas-2024-cadastro/"
+                    href="https://github.com/ricardoxsobral/secret-word"
                     target="_blank"
+                    rel="noreferrer"      
                   >
-                    <h5>Acessar</h5>
-                  </a>
-                </div>
-              </div>
-            </SwiperSlide>
-            <SwiperSlide>
-              <a href="https://www.advtavares.com.br/" target="_blank">
-                <img id="Projects-scroll" src={adv} />
-              </a>
-              <div className="infos">
-                <h4>MPT ADVOCACIA</h4>
-                <div className="btns">
-                  <a href="https://www.advtavares.com.br/" target="_blank">
-                    <h5>Acessar</h5>
+                    <h5>GitHub</h5>
                   </a>
                 </div>
               </div>
@@ -197,6 +183,7 @@ function Projects() {
               <a
                 href="https://open-weather-api-murex.vercel.app/"
                 target="_blank"
+                rel="noreferrer"
               >
                 <img id="Projects-scroll" src={tempo} />
               </a>
@@ -206,18 +193,21 @@ function Projects() {
                   <a
                     href="https://open-weather-api-murex.vercel.app/"
                     target="_blank"
+                    rel="noreferrer"
                   >
                     <h5>Acessar</h5>
                   </a>
                   <a
                     href="https://github.com/ricardoxsobral/OpenWeatherAPI/tree/meu-novo-branch"
                     target="_blank"
+                    rel="noreferrer"
                   >
                     <h5>GitHub</h5>
                   </a>
                 </div>
               </div>
             </SwiperSlide>
+            */}
           </Swiper>
         </div>
       </div>
